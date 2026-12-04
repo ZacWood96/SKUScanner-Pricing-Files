@@ -1,3 +1,3 @@
 {
-  "promoText": "Ask any of our associates about taking a free trial lesson with any of our professional instructors!\n\nSign up today to get $99 for your first month of private lessons!\n\nOther family members ready to join? Families who sign up more than one student get 10% off each student’s lessons!"
+  "promoText": "Take your first month of lessons for only $99!\n\nNot ready to schedule just yet? Pick up a Lessons Gift Card to save this promo price to use anytime before April!\n\nJoin us on December 12th for a free group guitar class!"
 }
